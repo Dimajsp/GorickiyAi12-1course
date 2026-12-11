@@ -13,7 +13,7 @@ label = tk.Label(window, text="Текст",
                 font=("Monaco", 26, "bold"),
                 background="black",
                 foreground="white")
-label.pack(expand=True)
+label.pack()
 
 
 def press():
