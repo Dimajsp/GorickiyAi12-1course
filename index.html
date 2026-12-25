@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Горицкий Дима — Портфолио</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header class="header">
+        <div class="container">
+            <h1>Горицкий Дима</h1>
+            <nav class="nav">
+                <a href="#about">Обо мне</a>
+                <a href="#skills">Мои навыки</a>
+                <a href="#project">Проект</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <main class="container main-content">
+        <section id="about" class="section">
+            <h2>Обо мне</h2>
+            <p>
+                Я учусь на первом курсе по направлению «Искусственный интеллект».
+                Осваиваю Python и пробую свои силы в создании сайтов на HTML и CSS.
+            </p>
+        </section>
+
+
+        <section id="skills" class="section">
+            <h2>Мои навыки</h2>
+            <ul class="skills-list">
+                <li>Работаю со строками и списками в Python.</li>
+                <li>Создаю терминальные игры и другие программы.</li>
+                <li>Оформляю визуал своих программ.</li>
+            </ul>
+        </section>
+
+
+        <section id="project" class="section">
+            <h2>Мой проект</h2>
+            <div class="project-card">
+                <h3>Oregon Trail</h3>
+                <p>
+                    Моя текстовая игра переносит в XIX век — в эпоху переселенцев,
+                    которые ехали на повозках через прерии и горы на Дикий Запад.
+                    Цель — довести отряд до Орегона, преодолев 2000 миль пути.
+                </p>
+                <p>
+                    В начале путешествия игрок выбирает персонажа: банкира с большим
+                    капиталом, запасливого фермера или доктора, который спасает отряд
+                    от болезней. Дальше — покупки в магазине (патроны, еда, детали,
+                    одежда и волы) и ежедневные решения: двигаться вперёд, устроить
+                    привал или заняться ремонтом телеги. А случайные события — бури,
+                    поломки и дикие животные — постоянно вносят свои коррективы.
+                </p>
+
+
+                <div class="app-window">
+                    <div class="window-titlebar">
+                        <span>Oregon Trail</span>
+                        <div class="window-controls">
+                            <span>&minus;</span>
+                            <span>&#9633;</span>
+                            <span>&times;</span>
+                        </div>
+                    </div>
+                    <div class="window-body">
+                        <div class="stats-row">
+                            <div class="stat-group">
+                                <label>Дата</label>
+                                <div class="stat-value">20 июня</div>
+                            </div>
+                            <div class="stat-group">
+                                <label>Пройдено</label>
+                                <div class="stat-value">500 из 2000 миль</div>
+                            </div>
+                        </div>
+                        <div class="stats-row">
+                            <div class="stat-group">
+                                <label>Здоровье / Сытость / Повозка</label>
+                                <div class="stat-value">80 / 70 / 45</div>
+                            </div>
+                            <div class="stat-group">
+                                <label>Припасы</label>
+                                <div class="stat-value">Патроны: 16 | Еда: 20 | Волы: 4</div>
+                            </div>
+                        </div>
+                        <div class="result-text">Что будете делать сегодня?</div>
+                        <button type="button" class="calc-btn">Идти дальше</button>
+                    </div>
+                </div>
+
+
+                <p>
+Случайные события и числа я генерирую модулем random, весь игровой
+                    день крутится в цикле while, а деньги и припасы лежат в переменных,
+                    которые проверяются через if-else.
+                </p>
+                <a href="https://github.com/Dimajsp/GorickiyAi12-1course/blob/main/oregon%20trail.py"
+                    target="_blank" class="github-btn">
+                    Открыть код на GitHub
+                </a>
+            </div>
+        </section>
+    </main>
+
+
+</body>
+</html>

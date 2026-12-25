@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #3d147e;
+    color: #3b2f23;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.header {
+    background: linear-gradient(135deg, #7e1ad1 0%, #3a0ddf 60%, #0bb98e 100%);
+    padding: 34px 0 30px;
+    color: #eaf3fd;
+    border-radius: 0 0 24px 24px;
+    box-shadow: 0 8px 24px rgba(74, 44, 23, 0.3);
+}
+
+.header h1 {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    margin-bottom: 18px;
+}
+
+.nav a {
+    display: inline-block;
+    color: #f3e2c7;
+    text-decoration: none;
+    margin-right: 8px;
+    padding: 7px 16px;
+    border-radius: 999px;
+    font-size: 15px;
+    border: 1px solid rgba(253, 246, 234, 0.3);
+    transition: background 0.2s, color 0.2s;
+}
+
+.nav a:hover {
+    background: rgba(6, 27, 221, 0.15);
+    color: #ffffff;
+}
+
+.main-content {
+    padding-top: 36px;
+    padding-bottom: 70px;
+}
+
+.section {
+    background: #fdf9f2;
+    border-radius: 16px;
+    padding: 28px 30px;
+    margin-bottom: 28px;
+    border: 1px solid #e6d5ba;
+    box-shadow: 0 4px 14px rgba(15, 7, 117, 0.08);
+}
+
+.section h2 {
+    font-size: 24px;
+    margin-bottom: 14px;
+    color: #0f5d81;
+    position: relative;
+    padding-left: 16px;
+}
+
+.section h2::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 5px;
+    bottom: 5px;
+    width: 5px;
+    border-radius: 3px;
+    background: linear-gradient(#2e3333, #080f09);
+}
+
+.section p {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #000000;
+}
+
+.skills-list {
+    list-style: none;
+}
+
+.skills-list li {
+    background: #f8f1e4;
+    border: 1px solid #e6d5ba;
+    border-left: 4px solid #156ed3;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.skills-list li:hover {
+    transform: translateX(4px);
+    box-shadow: 0 3px 10px rgba(139, 74, 31, 0.18);
+}
+
+.project-card {
+    padding: 0;
+    background: none;
+    box-shadow: none;
+}
+
+.project-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+    color: #0e3f6d;
+}
+
+.project-card p {
+    margin-bottom: 12px;
+}
+
+.app-window {
+    border: 1px solid #e0cfae;
+    border-radius: 14px;
+    overflow: hidden;
+    margin: 22px 0;
+    background: #fdfaf3;
+    box-shadow: 0 4px 16px rgba(74, 44, 23, 0.1);
+}
+
+.window-titlebar {
+    background: #f0e4cf;
+    color: #000000;
+    padding: 10px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 1px solid #e0cfae;
+}
+
+.window-controls span {
+    margin-left: 10px;
+    cursor: pointer;
+    color: #6aa090;
+    font-size: 13px;
+}
+
+.window-controls span:hover {
+    color: #2e5364;
+}
+
+.window-body {
+    padding: 22px;
+}
+
+.stats-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+}
+
+.stat-group {
+    flex: 1;
+    min-width: 180px;
+}
+
+.stat-group label {
+    display: block;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #2b3332;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.stat-value {
+    border: 1px solid #e0cfae;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 15px;
+    background: #ffffff;
+}
+
+.result-text {
+    margin-bottom: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #356c8b;
+}
+
+.calc-btn {
+    background: linear-gradient(135deg, #094f77, #690650);
+    color: #ffffff;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(131, 10, 201, 0.35);
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.calc-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(179, 107, 44, 0.45);
+}
+
+.github-btn {
+    display: inline-block;
+    background: #6f0e9c;
+    
+color: #fdf6ea;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background 0.2s, transform 0.15s;
+}
+
+.github-btn:hover {
+    background: #8013a1;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .section {
+        padding: 20px;
+    }
+
+    .stat-group {
+        min-width: 100%;
+    }
+}
